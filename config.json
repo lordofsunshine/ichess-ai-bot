@@ -1,0 +1,21 @@
+{
+  "browser": {
+    "headless": false,
+    "slowMo": 0,
+    "viewport": {
+      "width": 1366,
+      "height": 900
+    }
+  },
+  "engine": {
+    "depth": 3
+  },
+  "loop": {
+    "maxStepsPerGame": 200,
+    "actionDelayMs": 300,
+    "restartPauseMs": 1000
+  },
+  "storage": {
+    "logsDir": "logs"
+  }
+}
